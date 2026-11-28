@@ -17,3 +17,9 @@ export {
 export {
     ArticleViewSelector,
 } from './ui/ArticleViewSelector';
+
+export {
+    getArticleDetailData,
+    getArticleDetailError,
+    getArticleDetailIsLoading,
+} from './model/selectors/articleDetail';
