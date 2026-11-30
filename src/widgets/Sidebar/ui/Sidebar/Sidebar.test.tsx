@@ -8,6 +8,7 @@ describe('Sidebar', () => {
         componentRender(<Sidebar />);
         expect(screen.getByTestId('sidebar')).toBeInTheDocument();
     });
+
     test('Test toggle', () => {
         componentRender(<Sidebar />);
         const toogleBtn = screen.getByTestId('sidebar-toggle');

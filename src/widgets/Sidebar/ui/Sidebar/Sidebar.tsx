@@ -18,6 +18,7 @@ export const Sidebar = memo(({ className = '' }: SidebarProps) => {
     const onToggle = () => {
         setCollapsed((prev) => !prev);
     };
+
     const itemsList = useMemo(() => sidebarItemsList.map((item) => (
         <SidebarItem
             item={item}
