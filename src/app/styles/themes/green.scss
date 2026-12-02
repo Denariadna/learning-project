@@ -1,12 +1,12 @@
 .app_green_theme {
-    --bg-color: #f4fbf8;
-    --inverted-bg-color: #12352c;
+    --bg-color: #f3faf6;
+    --inverted-bg-color: #173c32;
     --secondary-bg-color: #d9f5e9;
     --card-bg-color: #b8ecd6;
-    --primary-color: #38d096;
-    --secondary-color: #23a427;
-    --inverted-primary-color: #2ac68b;
-    --inverted-secondary-color: #7ae6b6;
+    --primary-color: #176145;
+    --secondary-color: #3c6757;
+    --inverted-primary-color: #a4e8cc;
+    --inverted-secondary-color: #b9daca;
     --primary-text-color: #145c43;
     --secondary-text-color: #238462;
     --inverted-text-color: #fff;
@@ -19,5 +19,6 @@
     --code-bg: #2e551b;
 
     // card
-    --card-bg: #c3dfd3;
+    --card-bg: #fff;
+    --surface-border: #d6e8df;
 }

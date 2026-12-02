@@ -2,13 +2,17 @@
     width: 100%;
     height: var(--navbar-height);
     background: var(--inverted-bg-color);
+    border-bottom: 1px solid var(--nav-border);
     display: flex;
     align-items: center;
-    padding: 20px;
+    gap: 16px;
+    padding: 0 24px;
 }
 
-.links {
+.Navbar .links {
     margin-left: auto;
+    padding: 6px 12px;
+    background: var(--nav-hover-bg);
 }
 
 .mainLink {
@@ -16,6 +20,21 @@
 }
 
 .appName {
-    width: var(--sidebar-width);
-    margin-left: 15px;
+    width: calc(var(--sidebar-width) - 24px);
+}
+
+@media (width <= 600px) {
+    .Navbar {
+        gap: 12px;
+        padding-inline: 12px;
+    }
+
+    .appName {
+        width: auto;
+    }
+
+    .appName p {
+        font: var(--font-m);
+        font-weight: 600;
+    }
 }

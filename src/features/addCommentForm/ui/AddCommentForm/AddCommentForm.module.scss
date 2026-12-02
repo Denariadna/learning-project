@@ -1,11 +1,15 @@
 .AddCommentForm {
     padding: 20px;
     display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
     border: 1px solid var(--primary-color);
     justify-content: space-between;
     align-items: center;
 }
 
 .input {
-    flex-grow: 1;
+    flex: 1 1 14rem;
+    flex-wrap: wrap;
+    min-width: 0;
 }

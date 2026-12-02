@@ -1,12 +1,26 @@
 .link {
-    margin-left: 10px;
-    opacity: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 .item {
-    margin-top: 10px;
     display: flex;
     align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+}
+
+.item:hover,
+.item:focus-visible {
+    background: var(--nav-hover-bg);
+    opacity: 1;
+}
+
+.item:focus-visible {
+    outline: 2px solid currentcolor;
+    outline-offset: -2px;
 }
 
 .icon {
@@ -15,10 +29,10 @@
 }
 
 .collapsed {
-    width: var(--sidebar-width-collapsed);
+    justify-content: center;
+    gap: 0;
 
     .link {
-        opacity: 0;
-        transition: 0.2s opacity;
+        width: 0;
     }
 }

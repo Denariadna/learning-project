@@ -1,6 +1,6 @@
 .Card {
     padding: 15px;
-    border-radius: 12px;
+    border-radius: 16px;
 }
 
 .outlined {
@@ -9,4 +9,5 @@
 
 .normal {
     background: var(--card-bg);
+    box-shadow: 0 0 0 1px var(--surface-border), 0 4px 14px rgb(22 16 28 / 7%);
 }

@@ -1,5 +1,6 @@
 :root {
-    --font-family-main: consolas, "Times New Roman", serif;
+    --font-family-main: system-ui, "Segoe UI", sans-serif;
+    --font-family-mono: consolas, "Courier New", monospace;
     --font-size-m: 16px;
     --font-line-m: 24px;
     --font-m: var(--font-size-m) / var(--font-line-m) var(--font-family-main);
@@ -11,7 +12,7 @@
     --font-xl: var(--font-size-xl) / var(--font-line-xl) var(--font-family-main);
 
     // Размеры
-    --navbar-height: 50px;
+    --navbar-height: 60px;
     --sidebar-width: 300px;
     --sidebar-width-collapsed: 110px;
 
@@ -22,4 +23,6 @@
     --overlay-color: rgba(0 0 0 / 60%);
     --red-dark: #991616;
     --red-light: #e70d0d;
+    --nav-border: rgb(128 128 128 / 25%);
+    --nav-hover-bg: rgb(128 128 128 / 16%);
 }
