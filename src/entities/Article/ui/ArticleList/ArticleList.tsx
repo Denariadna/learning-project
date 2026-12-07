@@ -3,6 +3,8 @@ import { useTranslation } from 'react-i18next';
 import { classNames } from 'shared/lib/classNames/classNames';
 import { Text } from 'shared/ui/Text';
 import { TextSize } from 'shared/ui/Text/Text';
+import { AutoSizer, List, WindowScroller } from 'react-virtualized';
+import { PAGE_ID } from 'widgets/Page/Page';
 import { Article, ArticleView } from '../../model/types/article';
 import { ArticleListItem } from '../ArticleListItem';
 import { ArticleListItemSkeleton } from '../ArticleListItem/ArticleListItemSkeleton';
@@ -60,14 +62,32 @@ export const ArticleList = memo((props: ArticleListProps) => {
     }
 
     return (
-        <div className={classNames(cls.ArticleList, {}, [className, cls[view]])}>
-            {articles.length > 0
-                ? (
-                    articles.map(renderArticle)
-                )
-                : null}
+    // <div className={classNames(cls.ArticleList, {}, [className, cls[view]])}>
+    //     {articles.length > 0
+    //         ? (
+    //             articles.map(renderArticle)
+    //         )
+    //         : null}
 
-            {isLoading && getSkeletons(view) }
-        </div>
+        //     {isLoading && getSkeletons(view) }
+        // </div>
+        <WindowScroller
+            scrollElement={document.getElementById(PAGE_ID) as Element}
+        >
+            {() => (
+                <AutoSizer>
+                    {({ width, height }) => (
+                        <List
+                            width={width}
+                            height={height}
+                            rowCount={articles.length}
+                            rowHeight={40}
+                            rowRenderer={() => <div>row</div>}
+                            overscanRowCount={5}
+                        />
+                    )}
+                </AutoSizer>
+            )}
+        </WindowScroller>
     );
 });

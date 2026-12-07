@@ -18,6 +18,8 @@ interface PageProps {
     onScrollEnd?: () => void;
 }
 
+export const PAGE_ID = 'PAGE_ID';
+
 export const Page = memo((props: PageProps) => {
     const { className, children, onScrollEnd } = props;
     const wrapperRef = useRef() as MutableRefObject<HTMLDivElement>;
@@ -49,6 +51,7 @@ export const Page = memo((props: PageProps) => {
         <section
             ref={wrapperRef}
             className={classNames(cls.Page, {}, [className])}
+            id={PAGE_ID}
             onScroll={onScroll}
         >
             {children}
